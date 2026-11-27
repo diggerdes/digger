@@ -1,0 +1,93 @@
+[OPTIONS]
+Auto Index=Yes
+Contents file=DiGGer.toc
+Compatibility=1.1 or later
+Compiled file=DiGGer.chm
+Default topic=00Index.html
+Display compile progress=No
+Full-text search=Yes
+Full text search stop list file=..\..\..\gnuwin32\help\R.stp
+Title=R Help for package DiGGer
+
+
+[FILES]
+00Index.html
+Block.html
+Correlation.html
+DiGGer-package.html
+DiGGer.html
+Objective.html
+Phase.html
+addBlock.html
+addObjective.html
+addPhase.html
+amethod.html
+deleteBlock.html
+deleteObjective.html
+deletePhase.html
+des.ib00.html
+des.plot.html
+des.prep00.html
+des.split00.html
+des.strip00.html
+des.tab.html
+errcodes.html
+findblks.html
+formatstr.html
+get.dups.html
+getAType.html
+getBlock.html
+getConcurrence.DiGGer.html
+getCorrelation.html
+getCorrelationBlock.html
+getDesign.DiGGer.html
+getDesignLayout.DiGGer.html
+getError.DiGGer.html
+getInitialDesign.DiGGer.html
+getIntermediateDesign.DiGGer.html
+getLinearCovariate.html
+getMaxInterchanges.html
+getNumberOfBlocks.html
+getNumberOfObjectives.html
+getNumberOfSearchPhases.DiGGer.html
+getNumberOfTreatments.DiGGer.html
+getObjective.html
+getObjectiveWeight.html
+getPhase.DiGGer.html
+getReplicateLayout.DiGGer.html
+getSearchIntensity.html
+getSeeds.DiGGer.html
+getSwapBlock.html
+getTargetAValue.html
+getTreatmentVarianceRatio.DiGGer.html
+getdvec.html
+getidsgn.html
+indi.html
+nocomment.html
+plot.DiGGer.html
+ppage.html
+print.Block.html
+print.Correlation.html
+print.DiGGer.html
+print.Objective.html
+print.Phase.html
+printDiGGer.DiGGer.html
+rmodel.html
+run.DiGGer.html
+setAType.html
+setBlock.html
+setCorrelation.html
+setCorrelationBlock.html
+setInitialDesign.DiGGer.html
+setLinearCovariate.html
+setMaxInterchanges.html
+setObjective.html
+setObjectiveWeight.html
+setPhase.DiGGer.html
+setSearchIntensity.html
+setSeeds.DiGGer.html
+setSwapBlock.html
+setTargetAValue.html
+setTreatmentVarianceRatio.DiGGer.html
+summary.DiGGer.html
+ttab.html

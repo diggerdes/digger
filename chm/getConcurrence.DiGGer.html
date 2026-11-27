@@ -1,0 +1,86 @@
+<html><head><title>Get a Treatment-Block or Block-Treatment concurrence table summary.</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="stylesheet" type="text/css" href="Rchm.css">
+</head>
+<body>
+
+<table width="100%"><tr><td>getConcurrence.DiGGer(DiGGer)</td><td align="right">R Documentation</td></tr></table><object type="application/x-oleobject" classid="clsid:1e2a7bd0-dab9-11d0-b93a-00c04fc99f9e">
+<param name="keyword" value="R:   getConcurrence.DiGGer">
+<param name="keyword" value="R:   getConcurrence">
+<param name="keyword" value=" Get a Treatment-Block or Block-Treatment concurrence table summary.">
+</object>
+
+
+<h2>Get a Treatment-Block or Block-Treatment concurrence table summary.</h2>
+
+
+<h3>Description</h3>
+
+<p>
+Get a Treatment-Block or Block-Treatment concurrence table summary for
+a <code>DiGGer</code> experimental design.
+</p>
+
+
+<h3>Usage</h3>
+
+<pre>
+## S3 method for class 'DiGGer':
+getConcurrence(this, phaseno = 1, objectiveno = 1, blockno = 1,
+type = "Treatment-Block", ...)
+</pre>
+
+
+<h3>Arguments</h3>
+
+<table summary="R argblock">
+<tr valign="top"><td><code>this</code></td>
+<td>
+A <code>DiGGer</code> design object.</td></tr>
+<tr valign="top"><td><code>phaseno</code></td>
+<td>
+The <code>Phase</code> containing the <code>Block</code> object
+of interest.</td></tr>
+<tr valign="top"><td><code>objectiveno</code></td>
+<td>
+The <code>Objective</code> containing the <code>Block</code>
+object of interest.</td></tr>
+<tr valign="top"><td><code>blockno</code></td>
+<td>
+The <code>Block</code> object to be used in the summary.</td></tr>
+<tr valign="top"><td><code>type</code></td>
+<td>
+Either <code>"Treatment-Block"</code> or
+<code>"Block-Treatment"</code> concurrences to be tabulated.</td></tr>
+<tr valign="top"><td><code>...</code></td>
+<td>
+Not used.</td></tr>
+</table>
+
+<h3>Details</h3>
+
+<p>
+<code>getConcurrence</code> uses <code>Ntb=table(design,block)</code> to tabulate
+treatment concurrences in blocks then produces the summary table of
+the lower triangular matrix <code>Ntb%*%t(Ntb)</code> for the concurrences
+of pairs of treatments within blocks, or <code>t(Ntb)%*%Ntb</code> for the
+number of treatments in common between pairs of blocks.
+</p>
+
+
+<h3>Value</h3>
+
+<p>
+Table of concurrences</p>
+
+<h3>Author(s)</h3>
+
+<p>
+Neil Coombes
+</p>
+
+
+
+<hr><div align="center">[Package <em>DiGGer</em> version 0.2-1 <a href="00Index.html">Index</a>]</div>
+
+</body></html>

@@ -1,11 +1,13 @@
 Package: DiGGer
-Title: What the Package Does (One Line, Title Case)
-Version: 0.0.0.9000
-Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
-License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
-    license
+Version: 1.0.5
+Type: Package
+Date: 2020-04-25
+Title: DiGGer design generator under correlation and blocking
+Author: Neil Coombes <diggerdes@yahoo.com.au>
+Maintainer: Neil Coombes <diggerdes@yahoo.com.au>
+Depends: R.oo, R.methodsS3, MASS
+Description: DiGGer searches for A-efficient experimental designs under
+             specified blocking and correlation.
+LazyLoad: yes
+License: MIT + file LICENSE
 Config/roxygen2/version: 8.1.1
-Encoding: UTF-8
-Roxygen: list(markdown = TRUE)

@@ -1,0 +1,83 @@
+<html><head><title>Set the template for the swap blocks in a DiGGer search
+Phase.</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="stylesheet" type="text/css" href="Rchm.css">
+</head>
+<body>
+
+<table width="100%"><tr><td>setSwapBlock(DiGGer)</td><td align="right">R Documentation</td></tr></table><object type="application/x-oleobject" classid="clsid:1e2a7bd0-dab9-11d0-b93a-00c04fc99f9e">
+<param name="keyword" value="R:   setSwapBlock">
+<param name="keyword" value="R:   setSwapBlock.DiGGer">
+<param name="keyword" value="R:   setSwapBlock.Phase">
+<param name="keyword" value=" Set the template for the swap blocks in a DiGGer search
+Phase.">
+</object>
+
+
+<h2>Set the template for the swap blocks in a DiGGer search
+Phase.</h2>
+
+
+<h3>Description</h3>
+
+<p>
+Set the template for the swap blocks in a <code>DiGGer</code> search
+Phase.
+</p>
+
+
+<h3>Usage</h3>
+
+<pre>
+## S3 method for class 'DiGGer':
+setSwapBlock(this, phaseno = 1, RowsInSwapBlock,
+ColumnsInSwapBlock, ...)
+## S3 method for class 'Phase':
+setSwapBlock(this, RowsInSwapBlock,
+ColumnsInSwapBlock, ...)
+</pre>
+
+
+<h3>Arguments</h3>
+
+<table summary="R argblock">
+<tr valign="top"><td><code>this</code></td>
+<td>
+A <code>DiGGer</code> search object. </td></tr>
+<tr valign="top"><td><code>phaseno</code></td>
+<td>
+The <code>Phase</code> number to be modified. </td></tr>
+<tr valign="top"><td><code>RowsInSwapBlock</code></td>
+<td>
+Number of rows in the swap block template. </td></tr>
+<tr valign="top"><td><code>ColumnsInSwapBlock</code></td>
+<td>
+Number of columns in the swap block
+template. </td></tr>
+<tr valign="top"><td><code>...</code></td>
+<td>
+Not used. </td></tr>
+</table>
+
+<h3>Details</h3>
+
+<p>
+Treatment interchanges are allowed in the DiGGer search between plots
+in the same swap block having the same swap code. Swap blocks are
+determined by tiling the template from Row 1, Column 1 down and then
+across the design.  Unless initiial swap codes are supplied all
+experimental units have the same swap code.
+</p>
+
+
+<h3>Author(s)</h3>
+
+<p>
+Neil Coombes
+</p>
+
+
+
+<hr><div align="center">[Package <em>DiGGer</em> version 0.2-1 <a href="00Index.html">Index</a>]</div>
+
+</body></html>

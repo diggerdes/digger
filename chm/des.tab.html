@@ -1,0 +1,66 @@
+<html><head><title>Tabulate replication levels of treatments in a block.</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="stylesheet" type="text/css" href="Rchm.css">
+</head>
+<body>
+
+<table width="100%"><tr><td>des.tab(DiGGer)</td><td align="right">R Documentation</td></tr></table><object type="application/x-oleobject" classid="clsid:1e2a7bd0-dab9-11d0-b93a-00c04fc99f9e">
+<param name="keyword" value="R:   des.tab">
+<param name="keyword" value=" Tabulate replication levels of treatments in a block.">
+</object>
+
+
+<h2>Tabulate replication levels of treatments in a block.</h2>
+
+
+<h3>Description</h3>
+
+<p>
+Use <code>table(table())</code> to tally replication levels of treatments
+within each block of a design.
+</p>
+
+
+<h3>Usage</h3>
+
+<pre>
+des.tab(dsgn, nrpb, ncpb)
+</pre>
+
+
+<h3>Arguments</h3>
+
+<table summary="R argblock">
+<tr valign="top"><td><code>dsgn</code></td>
+<td>
+A matrix representation of a design.</td></tr>
+<tr valign="top"><td><code>nrpb</code></td>
+<td>
+Number of rows in the block template.</td></tr>
+<tr valign="top"><td><code>ncpb</code></td>
+<td>
+Number of columns in the block template.</td></tr>
+</table>
+
+<h3>Details</h3>
+
+<p>
+<code>des.tab</code> uses <code>table(table())</code> on blocks in a design to
+summarise the replication level of treatments within the block.  Blocks
+tile down and across the design starting from Row 1, Column 1.  The
+final block in a row or column may contain fewer units.  The tables for
+all blocks are printed.
+</p>
+
+
+<h3>Author(s)</h3>
+
+<p>
+Neil Coombes
+</p>
+
+
+
+<hr><div align="center">[Package <em>DiGGer</em> version 0.2-1 <a href="00Index.html">Index</a>]</div>
+
+</body></html>

@@ -1,0 +1,77 @@
+<html><head><title>Add a Phase object to a DiGGer search.</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="stylesheet" type="text/css" href="Rchm.css">
+</head>
+<body>
+
+<table width="100%"><tr><td>addPhase(DiGGer)</td><td align="right">R Documentation</td></tr></table><object type="application/x-oleobject" classid="clsid:1e2a7bd0-dab9-11d0-b93a-00c04fc99f9e">
+<param name="keyword" value="R:   addPhase">
+<param name="keyword" value="R:   addPhase.DiGGer">
+<param name="keyword" value=" Add a Phase object to a DiGGer search.">
+</object>
+
+
+<h2>Add a Phase object to a DiGGer search.</h2>
+
+
+<h3>Description</h3>
+
+<p>
+Add a <code>Phase()</code> object to a DiGGer search.
+</p>
+
+
+<h3>Usage</h3>
+
+<pre>
+## S3 method for class 'DiGGer':
+addPhase(this, newphase = Phase(), ...)
+</pre>
+
+
+<h3>Arguments</h3>
+
+<table summary="R argblock">
+<tr valign="top"><td><code>this</code></td>
+<td>
+The <code>DiGGer</code> object to be modified.</td></tr>
+<tr valign="top"><td><code>newphase</code></td>
+<td>
+A DiGGer <code>Phase</code> object.  The default
+<code>Phase()</code> object must be modified by specifying swap block
+parameters, <code>RowsInSwapBlock</code>, <code>ColmnsInSwapBlock</code>, and
+correlation block parameters, <code>RowsInCorrelationBlock</code>,
+<code>ColumnsInCorrelationBlock</code> which all have default values of 1.
+</td></tr>
+<tr valign="top"><td><code>...</code></td>
+<td>
+Not used.</td></tr>
+</table>
+
+<h3>Warning</h3>
+
+<p>
+Failure to modify the default <code>Phase()</code> settings
+will result in errors in swap block dimensions and correlation block
+dimensions.
+</p>
+
+
+<h3>Author(s)</h3>
+
+<p>
+Neil Coombes
+</p>
+
+
+<h3>See Also</h3>
+
+<p>
+<code><a href="Phase.html">Phase</a></code>.
+</p>
+
+
+
+<hr><div align="center">[Package <em>DiGGer</em> version 0.2-1 <a href="00Index.html">Index</a>]</div>
+
+</body></html>

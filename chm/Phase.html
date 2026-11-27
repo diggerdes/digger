@@ -1,0 +1,150 @@
+<html><head><title>DiGGer Phase object constructor function.</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="stylesheet" type="text/css" href="Rchm.css">
+</head>
+<body>
+
+<table width="100%"><tr><td>Phase(DiGGer)</td><td align="right">R Documentation</td></tr></table><object type="application/x-oleobject" classid="clsid:1e2a7bd0-dab9-11d0-b93a-00c04fc99f9e">
+<param name="keyword" value="R:   Phase">
+<param name="keyword" value=" DiGGer Phase object constructor function.">
+</object>
+
+
+<h2>DiGGer Phase object constructor function.</h2>
+
+
+<h3>Description</h3>
+
+<p>
+Create a <code>Phase</code> object component of a DiGGer search.
+</p>
+
+
+<h3>Usage</h3>
+
+<pre>
+Phase(RowsInSwapBlock = 1, ColumnsInSwapBlock = 1,
+RowsInCorrelationBlock = 1, ColumnsInCorrelationBlock = 1, AType =
+"A++", TargetAValue = 0, MaxInterchanges = 1e+05, SearchIntensity = 100,
+NoOfObjectives = 1, Objectives = list(Objective()))
+</pre>
+
+
+<h3>Arguments</h3>
+
+<table summary="R argblock">
+<tr valign="top"><td><code>RowsInSwapBlock</code></td>
+<td>
+Number of rows in the Swap Block template.</td></tr>
+<tr valign="top"><td><code>ColumnsInSwapBlock</code></td>
+<td>
+Number of columns in the Swap Block
+template.</td></tr>
+<tr valign="top"><td><code>RowsInCorrelationBlock</code></td>
+<td>
+Number of rows in the blocks of
+correlated error.</td></tr>
+<tr valign="top"><td><code>ColumnsInCorrelationBlock</code></td>
+<td>
+Number of columns in the blocks of
+correlated error.</td></tr>
+<tr valign="top"><td><code>AType</code></td>
+<td>
+The A-measure code, "A++", "Agg", "A22", "A11", "A1+",
+"Aa2" or "Aaa".</td></tr>
+<tr valign="top"><td><code>TargetAValue</code></td>
+<td>
+A-measure stopping rule for this <code>Phase</code>.</td></tr>
+<tr valign="top"><td><code>MaxInterchanges</code></td>
+<td>
+Maximum number of treatment interchanges
+stopping rule for this <code>Phase</code>.</td></tr>
+<tr valign="top"><td><code>SearchIntensity</code></td>
+<td>
+Percentage of interchanges to be considered for
+non-improving treatment interchange.</td></tr>
+<tr valign="top"><td><code>NoOfObjectives</code></td>
+<td>
+Number of objectives in this search
+<code>Phase</code>.</td></tr>
+<tr valign="top"><td><code>Objectives</code></td>
+<td>
+List of DiGGer <code>Objective()</code> objects to be
+optimised.</td></tr>
+</table>
+
+<h3>Details</h3>
+
+<p>
+A DiGGer search <code>Phase</code> is the framework for a call to the DiGGer
+search program.  The <code>Phase</code> object is a component of a
+<code>DiGGer</code> object.  When the <code>DiGGer</code> search is run each
+<code>Phase</code> optimises the current design subject to the A-measure
+<code>AType</code> measured on the <code>Objective</code>s specified.  A DiGGer
+search may have more than one <code>Phase</code>.  After a search
+<code>Phase</code> the optimised design is carried forward to the next
+<code>Phase</code> of the search.
+</p>
+<p>
+In this way a DiGGer search involves progressive refinement of a
+design.
+</p>
+<p>
+Swap blocks dimensions should be adjusted at the start of each search
+<code>Phase</code> so that objectives already optimised are not
+compromised.  This will mean that swap blocks should not be bigger
+than the smallest block in a completed search <code>Phase</code>.
+</p>
+<p>
+The blocks of correlated error defined by
+<code>RowsInCorrelationBlock</code> and <code>ColumnsInCorrelationBlock</code>
+should tile evenly over the design dimensions.
+</p>
+
+
+<h3>Value</h3>
+
+<table summary="R argblock">
+<tr valign="top"><td><code>.nrbs</code></td>
+<td>
+Number of rows in the Swap Block template.</td></tr>
+<tr valign="top"><td><code>.ncbs</code></td>
+<td>
+Number of columns in the Swap Block template.</td></tr>
+<tr valign="top"><td><code>.nrbv</code></td>
+<td>
+Number of rows in the blocks of correlated error.</td></tr>
+<tr valign="top"><td><code>.ncbv</code></td>
+<td>
+Number of columns in the blocks of correlated error.</td></tr>
+<tr valign="top"><td><code>.atype</code></td>
+<td>
+A-measure code.</td></tr>
+<tr valign="top"><td><code>.targa</code></td>
+<td>
+Target A-measure.</td></tr>
+<tr valign="top"><td><code>.maxint</code></td>
+<td>
+Maximum interchanges to test.</td></tr>
+<tr valign="top"><td><code>.srchint</code></td>
+<td>
+Search intensity.</td></tr>
+<tr valign="top"><td><code>.nobj</code></td>
+<td>
+Number of objectives.</td></tr>
+<tr valign="top"><td><code>.objve</code></td>
+<td>
+List of DiGGer <code>Objective</code>s.</td></tr>
+</table>
+
+<h3>Author(s)</h3>
+
+<p>
+Neil Coombes
+</p>
+
+
+
+<hr><div align="center">[Package <em>DiGGer</em> version 0.2-1 <a href="00Index.html">Index</a>]</div>
+
+</body></html>

@@ -1,0 +1,967 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<HEAD></HEAD><HTML><BODY>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Package DiGGer:  Contents">
+<param name="Local" value="00Index.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Package DiGGer:  R objects">
+</OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="DiGGer-package">
+<param name="Local" value="DiGGer-package.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="addBlock">
+<param name="Local" value="addBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="addBlock.DiGGer">
+<param name="Local" value="addBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="addBlock.Objective">
+<param name="Local" value="addBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="addBlock.Phase">
+<param name="Local" value="addBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="addObjective">
+<param name="Local" value="addObjective.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="addObjective.DiGGer">
+<param name="Local" value="addObjective.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="addObjective.Phase">
+<param name="Local" value="addObjective.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="addPhase">
+<param name="Local" value="addPhase.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="addPhase.DiGGer">
+<param name="Local" value="addPhase.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Block">
+<param name="Local" value="Block.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Correlation">
+<param name="Local" value="Correlation.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="deleteBlock">
+<param name="Local" value="deleteBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="deleteBlock.DiGGer">
+<param name="Local" value="deleteBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="deleteBlock.Objective">
+<param name="Local" value="deleteBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="deleteBlock.Phase">
+<param name="Local" value="deleteBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="deleteObjective">
+<param name="Local" value="deleteObjective.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="deleteObjective.DiGGer">
+<param name="Local" value="deleteObjective.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="deleteObjective.Phase">
+<param name="Local" value="deleteObjective.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="deletePhase">
+<param name="Local" value="deletePhase.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="deletePhase.DiGGer">
+<param name="Local" value="deletePhase.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="des.ib00">
+<param name="Local" value="des.ib00.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="des.plot">
+<param name="Local" value="des.plot.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="des.prep00">
+<param name="Local" value="des.prep00.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="des.split00">
+<param name="Local" value="des.split00.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="des.strip00">
+<param name="Local" value="des.strip00.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="des.tab">
+<param name="Local" value="des.tab.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="DiGGer">
+<param name="Local" value="DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="errcodes">
+<param name="Local" value="errcodes.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="findblks">
+<param name="Local" value="findblks.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="get.dups">
+<param name="Local" value="get.dups.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getAType">
+<param name="Local" value="getAType.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getAType.DiGGer">
+<param name="Local" value="getAType.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getAType.Phase">
+<param name="Local" value="getAType.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getBlock">
+<param name="Local" value="getBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getBlock.DiGGer">
+<param name="Local" value="getBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getBlock.Objective">
+<param name="Local" value="getBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getBlock.Phase">
+<param name="Local" value="getBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getConcurrence">
+<param name="Local" value="getConcurrence.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getConcurrence.DiGGer">
+<param name="Local" value="getConcurrence.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getCorrelation">
+<param name="Local" value="getCorrelation.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getCorrelation.DiGGer">
+<param name="Local" value="getCorrelation.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getCorrelation.Objective">
+<param name="Local" value="getCorrelation.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getCorrelation.Phase">
+<param name="Local" value="getCorrelation.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getCorrelationBlock">
+<param name="Local" value="getCorrelationBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getCorrelationBlock.DiGGer">
+<param name="Local" value="getCorrelationBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getCorrelationBlock.Phase">
+<param name="Local" value="getCorrelationBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getDesign">
+<param name="Local" value="getDesign.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getDesign.DiGGer">
+<param name="Local" value="getDesign.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getDesignLayout">
+<param name="Local" value="getDesignLayout.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getDesignLayout.DiGGer">
+<param name="Local" value="getDesignLayout.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getError">
+<param name="Local" value="getError.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getError.DiGGer">
+<param name="Local" value="getError.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getidsgn">
+<param name="Local" value="getidsgn.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getInitialDesign">
+<param name="Local" value="getInitialDesign.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getInitialDesign.DiGGer">
+<param name="Local" value="getInitialDesign.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getIntermediateDesign">
+<param name="Local" value="getIntermediateDesign.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getIntermediateDesign.DiGGer">
+<param name="Local" value="getIntermediateDesign.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getLinearCovariate">
+<param name="Local" value="getLinearCovariate.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getLinearCovariate.DiGGer">
+<param name="Local" value="getLinearCovariate.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getLinearCovariate.Objective">
+<param name="Local" value="getLinearCovariate.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getLinearCovariate.Phase">
+<param name="Local" value="getLinearCovariate.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getMaxInterchanges">
+<param name="Local" value="getMaxInterchanges.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getMaxInterchanges.DiGGer">
+<param name="Local" value="getMaxInterchanges.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getMaxInterchanges.Phase">
+<param name="Local" value="getMaxInterchanges.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getNumberOfBlocks">
+<param name="Local" value="getNumberOfBlocks.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getNumberOfBlocks.DiGGer">
+<param name="Local" value="getNumberOfBlocks.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getNumberOfBlocks.Objective">
+<param name="Local" value="getNumberOfBlocks.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getNumberOfBlocks.Phase">
+<param name="Local" value="getNumberOfBlocks.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getNumberOfObjectives">
+<param name="Local" value="getNumberOfObjectives.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getNumberOfObjectives.DiGGer">
+<param name="Local" value="getNumberOfObjectives.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getNumberOfObjectives.Phase">
+<param name="Local" value="getNumberOfObjectives.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getNumberOfSearchPhases">
+<param name="Local" value="getNumberOfSearchPhases.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getNumberOfSearchPhases.DiGGer">
+<param name="Local" value="getNumberOfSearchPhases.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getNumberOfTreatments">
+<param name="Local" value="getNumberOfTreatments.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getNumberOfTreatments.DiGGer">
+<param name="Local" value="getNumberOfTreatments.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getObjective">
+<param name="Local" value="getObjective.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getObjective.DiGGer">
+<param name="Local" value="getObjective.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getObjective.Phase">
+<param name="Local" value="getObjective.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getObjectiveWeight">
+<param name="Local" value="getObjectiveWeight.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getObjectiveWeight.DiGGer">
+<param name="Local" value="getObjectiveWeight.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getObjectiveWeight.Objective">
+<param name="Local" value="getObjectiveWeight.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getObjectiveWeight.Phase">
+<param name="Local" value="getObjectiveWeight.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getPhase">
+<param name="Local" value="getPhase.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getPhase.DiGGer">
+<param name="Local" value="getPhase.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getReplicateLayout">
+<param name="Local" value="getReplicateLayout.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getReplicateLayout.DiGGer">
+<param name="Local" value="getReplicateLayout.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getSearchIntensity">
+<param name="Local" value="getSearchIntensity.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getSearchIntensity.DiGGer">
+<param name="Local" value="getSearchIntensity.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getSearchIntensity.Phase">
+<param name="Local" value="getSearchIntensity.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getSeeds">
+<param name="Local" value="getSeeds.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getSeeds.DiGGer">
+<param name="Local" value="getSeeds.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getSwapBlock">
+<param name="Local" value="getSwapBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getSwapBlock.DiGGer">
+<param name="Local" value="getSwapBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getSwapBlock.Phase">
+<param name="Local" value="getSwapBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getTargetAValue">
+<param name="Local" value="getTargetAValue.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getTargetAValue.DiGGer">
+<param name="Local" value="getTargetAValue.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getTargetAValue.Phase">
+<param name="Local" value="getTargetAValue.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getTreatmentVarianceRatio">
+<param name="Local" value="getTreatmentVarianceRatio.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="getTreatmentVarianceRatio.DiGGer">
+<param name="Local" value="getTreatmentVarianceRatio.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="indi">
+<param name="Local" value="indi.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Objective">
+<param name="Local" value="Objective.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Phase">
+<param name="Local" value="Phase.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="plot">
+<param name="Local" value="plot.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="plot.DiGGer">
+<param name="Local" value="plot.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="ppage">
+<param name="Local" value="ppage.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="print.Block">
+<param name="Local" value="print.Block.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="print.Correlation">
+<param name="Local" value="print.Correlation.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="print.DiGGer">
+<param name="Local" value="print.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="print.Objective">
+<param name="Local" value="print.Objective.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="print.Phase">
+<param name="Local" value="print.Phase.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="printDiGGer">
+<param name="Local" value="printDiGGer.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="printDiGGer.DiGGer">
+<param name="Local" value="printDiGGer.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="run">
+<param name="Local" value="run.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="run.DiGGer">
+<param name="Local" value="run.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setAType">
+<param name="Local" value="setAType.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setAType.DiGGer">
+<param name="Local" value="setAType.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setAType.Phase">
+<param name="Local" value="setAType.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setBlock">
+<param name="Local" value="setBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setBlock.DiGGer">
+<param name="Local" value="setBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setBlock.Objective">
+<param name="Local" value="setBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setBlock.Phase">
+<param name="Local" value="setBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setCorrelation">
+<param name="Local" value="setCorrelation.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setCorrelation.DiGGer">
+<param name="Local" value="setCorrelation.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setCorrelation.Objective">
+<param name="Local" value="setCorrelation.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setCorrelation.Phase">
+<param name="Local" value="setCorrelation.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setCorrelationBlock">
+<param name="Local" value="setCorrelationBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setCorrelationBlock.DiGGer">
+<param name="Local" value="setCorrelationBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setCorrelationBlock.Phase">
+<param name="Local" value="setCorrelationBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setInitialDesign">
+<param name="Local" value="setInitialDesign.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setInitialDesign.DiGGer">
+<param name="Local" value="setInitialDesign.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setLinearCovariate">
+<param name="Local" value="setLinearCovariate.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setLinearCovariate.DiGGer">
+<param name="Local" value="setLinearCovariate.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setLinearCovariate.Objective">
+<param name="Local" value="setLinearCovariate.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setLinearCovariate.Phase">
+<param name="Local" value="setLinearCovariate.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setMaxInterchanges">
+<param name="Local" value="setMaxInterchanges.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setMaxInterchanges.DiGGer">
+<param name="Local" value="setMaxInterchanges.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setMaxInterchanges.Phase">
+<param name="Local" value="setMaxInterchanges.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setObjective">
+<param name="Local" value="setObjective.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setObjective.DiGGer">
+<param name="Local" value="setObjective.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setObjective.Phase">
+<param name="Local" value="setObjective.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setObjectiveWeight">
+<param name="Local" value="setObjectiveWeight.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setObjectiveWeight.DiGGer">
+<param name="Local" value="setObjectiveWeight.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setObjectiveWeight.Objective">
+<param name="Local" value="setObjectiveWeight.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setObjectiveWeight.Phase">
+<param name="Local" value="setObjectiveWeight.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setPhase">
+<param name="Local" value="setPhase.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setPhase.DiGGer">
+<param name="Local" value="setPhase.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setSearchIntensity">
+<param name="Local" value="setSearchIntensity.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setSearchIntensity.DiGGer">
+<param name="Local" value="setSearchIntensity.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setSearchIntensity.Phase">
+<param name="Local" value="setSearchIntensity.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setSeeds">
+<param name="Local" value="setSeeds.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setSeeds.DiGGer">
+<param name="Local" value="setSeeds.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setSwapBlock">
+<param name="Local" value="setSwapBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setSwapBlock.DiGGer">
+<param name="Local" value="setSwapBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setSwapBlock.Phase">
+<param name="Local" value="setSwapBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setTargetAValue">
+<param name="Local" value="setTargetAValue.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setTargetAValue.DiGGer">
+<param name="Local" value="setTargetAValue.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setTargetAValue.Phase">
+<param name="Local" value="setTargetAValue.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setTreatmentVarianceRatio">
+<param name="Local" value="setTreatmentVarianceRatio.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="setTreatmentVarianceRatio.DiGGer">
+<param name="Local" value="setTreatmentVarianceRatio.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="summary">
+<param name="Local" value="summary.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="summary.DiGGer">
+<param name="Local" value="summary.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="ttab">
+<param name="Local" value="ttab.html">
+</OBJECT>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Package DiGGer:  Titles">
+</OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Add a block to an objective in a DiGGer object.">
+<param name="Local" value="addBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Add a Phase object to a DiGGer search.">
+<param name="Local" value="addPhase.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Add an Objective to a DiGGer search.">
+<param name="Local" value="addObjective.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Constructor function for a DiGGer design search.">
+<param name="Local" value="DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Constructor function for a DiGGer Objective.">
+<param name="Local" value="Objective.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Delete a Block from an objective in a DiGGer search">
+<param name="Local" value="deleteBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Delete a Phase from a Digger search.">
+<param name="Local" value="deletePhase.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Delete an Objective from a DiGGer search">
+<param name="Local" value="deleteObjective.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="DiGGer Block object constructor.">
+<param name="Local" value="Block.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="DiGGer Correlation object constructor.">
+<param name="Local" value="Correlation.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="DiGGer error message texts.">
+<param name="Local" value="errcodes.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="DiGGer experimental design generator.">
+<param name="Local" value="DiGGer-package.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="DiGGer Phase object constructor function.">
+<param name="Local" value="Phase.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Form an indicator matrix.">
+<param name="Local" value="indi.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Function for an Incomplete Block Design Search">
+<param name="Local" value="des.ib00.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Function to generate a DiGGer search for a p-rep design">
+<param name="Local" value="des.prep00.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Function to produce a strip-plot design">
+<param name="Local" value="des.strip00.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Function to produce Split-plot designs">
+<param name="Local" value="des.split00.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Generate an initial design for a DiGGer search.">
+<param name="Local" value="getidsgn.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Generate block codes.">
+<param name="Local" value="findblks.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get a Block object from a DiGGer search object.">
+<param name="Local" value="getBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get a Correlation object from a DiGGer search.">
+<param name="Local" value="getCorrelation.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get a Phase object from a DiGGer search.">
+<param name="Local" value="getPhase.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get a Treatment-Block or Block-Treatment concurrence table summary.">
+<param name="Local" value="getConcurrence.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get an error message from a DiGGer object.">
+<param name="Local" value="getError.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get an objective from a DiGGer search.">
+<param name="Local" value="getObjective.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get swap block dimensions in a DiGGer search phase.">
+<param name="Local" value="getSwapBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get the A-efficiency code in a DiGGer search phase">
+<param name="Local" value="getAType.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get the design from a DiGGer search phase.">
+<param name="Local" value="getIntermediateDesign.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get the dimensions of a DiGGer replicate.">
+<param name="Local" value="getReplicateLayout.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get the initial design used in a DiGGer search.">
+<param name="Local" value="getInitialDesign.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get the initial Random Number Generator seeds.">
+<param name="Local" value="getSeeds.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get the layout dimensions of a DiGGer design.">
+<param name="Local" value="getDesignLayout.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get the linear covariate from a DiGGer objective.">
+<param name="Local" value="getLinearCovariate.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get the matrix of design numbers from a DiGGer search.">
+<param name="Local" value="getDesign.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get the maximum treatment interchanges for a DiGGer search phase.">
+<param name="Local" value="getMaxInterchanges.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get the number of block factors in a DiGGer objective">
+<param name="Local" value="getNumberOfBlocks.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get the number of objectives in a DiGGer search phase.">
+<param name="Local" value="getNumberOfObjectives.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get the number of search phases in a DiGGer search.">
+<param name="Local" value="getNumberOfSearchPhases.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get the number of treatments in a DiGGer search.">
+<param name="Local" value="getNumberOfTreatments.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get the search intensity in a DiGGer search phase.">
+<param name="Local" value="getSearchIntensity.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get the target A-measure for a DiGGer search phase.">
+<param name="Local" value="getTargetAValue.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get the treatment variance ratio from a DiGGer search.">
+<param name="Local" value="getTreatmentVarianceRatio.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get the vector of duplicated treatments.">
+<param name="Local" value="get.dups.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Get the weight used for a DiGGer objective.">
+<param name="Local" value="getObjectiveWeight.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Modify a Correlation object in a DiGGer search.">
+<param name="Local" value="setCorrelation.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Modify a DiGGer search Phase.">
+<param name="Local" value="setPhase.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Modify the parameters for a Block object.">
+<param name="Local" value="setBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Plot a design as a matrix">
+<param name="Local" value="des.plot.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Plot DiGGer design labels.">
+<param name="Local" value="plot.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Print a Block object.">
+<param name="Local" value="print.Block.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Print a DiGGer Correlation object.">
+<param name="Local" value="print.Correlation.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Print a DiGGer input file.">
+<param name="Local" value="printDiGGer.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Print a DiGGer Objective">
+<param name="Local" value="print.Objective.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Print a DiGGer Phase.">
+<param name="Local" value="print.Phase.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Print a DiGGer search object.">
+<param name="Local" value="print.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Produce a table of frequencies in an object.">
+<param name="Local" value="ttab.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Run a DiGGer search.">
+<param name="Local" value="run.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Set an Initial Design for a DiGGer search.">
+<param name="Local" value="setInitialDesign.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Set an Objective to optimise in a DiGGer search">
+<param name="Local" value="setObjective.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Set the Linear Covariate in a DiGGer search objective.">
+<param name="Local" value="setLinearCovariate.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Set the maximum number of treatment interchanges in a DiGGer search Phase.">
+<param name="Local" value="setMaxInterchanges.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Set the Random Number Generator Seeds for a DiGGer search.">
+<param name="Local" value="setSeeds.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Set the scaling weight for a DiGGer Objective.">
+<param name="Local" value="setObjectiveWeight.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Set the Search Intensity for a DiGGer search phase.">
+<param name="Local" value="setSearchIntensity.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Set the target A-value.">
+<param name="Local" value="setTargetAValue.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Set the template for blocks of correlated error.">
+<param name="Local" value="setCorrelationBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Set the template for the swap blocks in a DiGGer search Phase.">
+<param name="Local" value="setSwapBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Set the treatment variance ratio.">
+<param name="Local" value="setTreatmentVarianceRatio.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Set the type of A-Measure for a DiGGer search phase.">
+<param name="Local" value="setAType.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Show the dimensions of a correlation block in a DiGGer search.">
+<param name="Local" value="getCorrelationBlock.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Summarise the DiGGer search.">
+<param name="Local" value="summary.DiGGer.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Tabulate replication levels of treatments in a block.">
+<param name="Local" value="des.tab.html">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="View an object using page.">
+<param name="Local" value="ppage.html">
+</OBJECT>
+</UL>
+</UL>
+</BODY></HTML>

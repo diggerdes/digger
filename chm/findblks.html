@@ -1,0 +1,72 @@
+<html><head><title>Generate block codes.</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="stylesheet" type="text/css" href="Rchm.css">
+</head>
+<body>
+
+<table width="100%"><tr><td>findblks(DiGGer)</td><td align="right">R Documentation</td></tr></table><object type="application/x-oleobject" classid="clsid:1e2a7bd0-dab9-11d0-b93a-00c04fc99f9e">
+<param name="keyword" value="R:   findblks">
+<param name="keyword" value=" Generate block codes.">
+</object>
+
+
+<h2>Generate block codes.</h2>
+
+
+<h3>Description</h3>
+
+<p>
+<code>findblks</code> uses the design dimensions and the block dimensions to
+generate a block code for each experimental unit in a design.
+</p>
+
+
+<h3>Usage</h3>
+
+<pre>
+findblks(nrbd, ncbd, nrpb, ncpb)
+</pre>
+
+
+<h3>Arguments</h3>
+
+<table summary="R argblock">
+<tr valign="top"><td><code>nrbd</code></td>
+<td>
+Number of rows in the design.</td></tr>
+<tr valign="top"><td><code>ncbd</code></td>
+<td>
+Number of columns in the design.</td></tr>
+<tr valign="top"><td><code>nrpb</code></td>
+<td>
+Number of rows in the template block.</td></tr>
+<tr valign="top"><td><code>ncpb</code></td>
+<td>
+Number of columns in the template block.</td></tr>
+</table>
+
+<h3>Details</h3>
+
+<p>
+Blocks are tiled from row 1, column 1 down and across the design with
+blocks numbered in vec order.  The final block in a row or column may
+contain fewer units.
+</p>
+
+
+<h3>Value</h3>
+
+<p>
+A matrix of block identifying numbers.</p>
+
+<h3>Author(s)</h3>
+
+<p>
+Neil Coombes
+</p>
+
+
+
+<hr><div align="center">[Package <em>DiGGer</em> version 0.2-1 <a href="00Index.html">Index</a>]</div>
+
+</body></html>

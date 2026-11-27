@@ -1,0 +1,95 @@
+<html><head><title>DiGGer Correlation object constructor.</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="stylesheet" type="text/css" href="Rchm.css">
+</head>
+<body>
+
+<table width="100%"><tr><td>Correlation(DiGGer)</td><td align="right">R Documentation</td></tr></table><object type="application/x-oleobject" classid="clsid:1e2a7bd0-dab9-11d0-b93a-00c04fc99f9e">
+<param name="keyword" value="R:   Correlation">
+<param name="keyword" value=" DiGGer Correlation object constructor.">
+</object>
+
+
+<h2>DiGGer Correlation object constructor.</h2>
+
+
+<h3>Description</h3>
+
+<p>
+Create a <code>Correlation</code> object component of a DiGGer objective.
+</p>
+
+
+<h3>Usage</h3>
+
+<pre>
+Correlation(RowModel = "AR", RowParameter = 0.5, ColumnModel = "AR",
+ColumnParameter = 0.5, SpatialVarianceRatio = 1) 
+</pre>
+
+
+<h3>Arguments</h3>
+
+<table summary="R argblock">
+<tr valign="top"><td><code>RowModel</code></td>
+<td>
+The correlation pattern between rows may be "AR"
+AutoRegressive, "MA" Moving Average, or "ID" no correlation. </td></tr>
+<tr valign="top"><td><code>RowParameter</code></td>
+<td>
+Valid parameter values p, for "AR" -1&lt;p&lt;1, for "MA"
+-0.5&lt;p&lt;0.5 and for "ID" p=0.</td></tr>
+<tr valign="top"><td><code>ColumnModel</code></td>
+<td>
+As for <code>RowModel</code>.</td></tr>
+<tr valign="top"><td><code>ColumnParameter</code></td>
+<td>
+As for <code>RowParameter</code>.</td></tr>
+<tr valign="top"><td><code>SpatialVarianceRatio</code></td>
+<td>
+The variance component ratio associated
+with the correlation between experimental units.</td></tr>
+</table>
+
+<h3>Details</h3>
+
+<p>
+The correlation in an "AR" process with parameter p decreases with
+separation according to p^|i-j| where |i-j| is the separation between
+rows or columns.  The correlation in an "MA" process is p for adjacent
+rows or columns and 0 otherwise. There is no correlation between rows or
+columns for an identity, "ID", model.
+</p>
+
+
+<h3>Value</h3>
+
+<table summary="R argblock">
+<tr valign="top"><td><code>.rmod</code></td>
+<td>
+Row model of correlation object.</td></tr>
+<tr valign="top"><td><code>.rhor</code></td>
+<td>
+Correlation parameter for rows.</td></tr>
+<tr valign="top"><td><code>.cmod</code></td>
+<td>
+Column model of correlation object.</td></tr>
+<tr valign="top"><td><code>.rhoc</code></td>
+<td>
+Correlation parameter for columns.</td></tr>
+<tr valign="top"><td><code>.gamma</code></td>
+<td>
+Variance component ratio of correlation object.</td></tr>
+</table>
+
+<h3>Author(s)</h3>
+
+<p>
+Neil Coombes
+</p>
+
+
+
+<hr><div align="center">[Package <em>DiGGer</em> version 0.2-1 <a href="00Index.html">Index</a>]</div>
+
+</body></html>

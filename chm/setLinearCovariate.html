@@ -1,0 +1,78 @@
+<html><head><title>Set the Linear Covariate in a DiGGer search objective.</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="stylesheet" type="text/css" href="Rchm.css">
+</head>
+<body>
+
+<table width="100%"><tr><td>setLinearCovariate(DiGGer)</td><td align="right">R Documentation</td></tr></table><object type="application/x-oleobject" classid="clsid:1e2a7bd0-dab9-11d0-b93a-00c04fc99f9e">
+<param name="keyword" value="R:   setLinearCovariate">
+<param name="keyword" value="R:   setLinearCovariate.DiGGer">
+<param name="keyword" value="R:   setLinearCovariate.Phase">
+<param name="keyword" value="R:   setLinearCovariate.Objective">
+<param name="keyword" value=" Set the Linear Covariate in a DiGGer search objective.">
+</object>
+
+
+<h2>Set the Linear Covariate in a DiGGer search objective.</h2>
+
+
+<h3>Description</h3>
+
+<p>
+Set the Linear Covariate in a <code>DiGGer</code> search objective.
+</p>
+
+
+<h3>Usage</h3>
+
+<pre>
+## S3 method for class 'DiGGer':
+setLinearCovariate(this, phaseno = 1, objectiveno = 1,
+LinearCovariate = "NONE", ...)
+
+## S3 method for class 'Phase':
+setLinearCovariate(this, objectiveno = 1,
+LinearCovariate = "NONE", ...)
+
+## S3 method for class 'Objective':
+setLinearCovariate(this, LinearCovariate = "NONE", ...)
+</pre>
+
+
+<h3>Arguments</h3>
+
+<table summary="R argblock">
+<tr valign="top"><td><code>this</code></td>
+<td>
+A <code>DiGGer</code> search object. </td></tr>
+<tr valign="top"><td><code>phaseno</code></td>
+<td>
+The phase number of the DiGGer search to be
+modified. </td></tr>
+<tr valign="top"><td><code>objectiveno</code></td>
+<td>
+The objective number of the DiGGer search phase to
+be modified. </td></tr>
+<tr valign="top"><td><code>LinearCovariate</code></td>
+<td>
+A text specifying the linear covariate:
+<code>"NONE"</code> for no linear covariate, <code>"ROWS"</code> for a linear
+covariate based on row number, <code>"COLUMNS"</code> for a linear
+covariate based on column number or <code>"BOTH"</code> for two
+covariates, one for rows and one for columns in the design. </td></tr>
+<tr valign="top"><td><code>...</code></td>
+<td>
+Not used. </td></tr>
+</table>
+
+<h3>Author(s)</h3>
+
+<p>
+Neil Coombes
+</p>
+
+
+
+<hr><div align="center">[Package <em>DiGGer</em> version 0.2-1 <a href="00Index.html">Index</a>]</div>
+
+</body></html>

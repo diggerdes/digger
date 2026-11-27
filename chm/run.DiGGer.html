@@ -1,0 +1,113 @@
+<html><head><title>Run a DiGGer search.</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="stylesheet" type="text/css" href="Rchm.css">
+</head>
+<body>
+
+<table width="100%"><tr><td>run(DiGGer)</td><td align="right">R Documentation</td></tr></table><object type="application/x-oleobject" classid="clsid:1e2a7bd0-dab9-11d0-b93a-00c04fc99f9e">
+<param name="keyword" value="R:   run">
+<param name="keyword" value="R:   run.DiGGer">
+<param name="keyword" value=" Run a DiGGer search.">
+</object>
+
+
+<h2>Run a DiGGer search.</h2>
+
+
+<h3>Description</h3>
+
+<p>
+Run a <code>DiGGer</code> search to optimise a design subject to specified
+correlation, blocking and A-measure type.
+</p>
+
+
+<h3>Usage</h3>
+
+<pre>
+## S3 method for class 'DiGGer':
+run(this, newstart = FALSE, err = errcodes,
+continue=FALSE, ...)
+</pre>
+
+
+<h3>Arguments</h3>
+
+<table summary="R argblock">
+<tr valign="top"><td><code>this</code></td>
+<td>
+A <code>DiGGer</code> object. </td></tr>
+<tr valign="top"><td><code>newstart</code></td>
+<td>
+If <code>newstart</code> is <code>TRUE</code> create a new
+starting design else use the current starting design. </td></tr>
+<tr valign="top"><td><code>errcodes</code></td>
+<td>
+Data file of error codes. </td></tr>
+<tr valign="top"><td><code>continue</code></td>
+<td>
+If <code>TRUE</code> a search will be run even if the
+DiGGer object contains a completed search, otherwise a search will
+not be run to prevent overwriting the current search. </td></tr>
+<tr valign="top"><td><code>...</code></td>
+<td>
+Not used. </td></tr>
+</table>
+
+<h3>Value</h3>
+
+<p>
+A <code>DiGGer</code> design object.
+</p>
+<table summary="R argblock">
+<tr valign="top"><td><code>add.col</code></td>
+<td>
+<code>TRUE</code> if a dummy column has been added to
+<code>BlockIn2D</code>, <code>FALSE</code> otherwise.</td></tr>
+<tr valign="top"><td><code>add.row</code></td>
+<td>
+<code>TRUE</code> if a dummy row has been added to
+<code>BlockIn2D</code>, <code>FALSE</code> otherwise.</td></tr>
+<tr valign="top"><td><code>ddphase</code></td>
+<td>
+A list with an element for each phase of the search
+initially set <code>NULL</code>.  An element is populated with
+<code>seeds</code>, <code>Design</code>, <code>AMeasures</code> and
+<code>LastImprovement</code> as each search phase is
+completed. </td></tr>
+<tr valign="top"><td><code>dlist</code></td>
+<td>
+A data frame holding the field-book listing of the
+design, with rows nested within columns of the design. </td></tr>
+</table>
+
+<h3>Author(s)</h3>
+
+<p>
+Neil Coombes
+</p>
+
+
+<h3>References</h3>
+
+<p>
+Coombes, N.E. (2002) The Reactive Tabu Search for Efficient Correlated
+Experimental Designs.  PhD Thesis, Liverpool John Moores University.
+</p>
+
+
+<h3>Examples</h3>
+
+<pre>
+# Example of search set up for 21 treatments
+# arranged in 21 rows by 3 columns
+# with replicates 21 rows by 1 column
+d21 &lt;- DiGGer(21, 21,3, 21,1)
+d21 &lt;- run(d21)
+</pre>
+
+
+
+<hr><div align="center">[Package <em>DiGGer</em> version 0.2-1 <a href="00Index.html">Index</a>]</div>
+
+</body></html>
